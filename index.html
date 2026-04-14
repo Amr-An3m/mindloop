@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindloop | Get Inspired</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- HLS.js for video streaming -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div style="display: flex; align-items: center; gap: 3rem;">
+                <a href="#" class="logo">
+                    <div class="logo-mark">
+                        <div class="logo-mark-inner"></div>
+                    </div>
+                    <span class="logo-text">Mindloop</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <span class="nav-dot">•</span>
+                    <a href="#how-it-works">How It Works</a>
+                    <span class="nav-dot">•</span>
+                    <a href="#philosophy">Philosophy</a>
+                    <span class="nav-dot">•</span>
+                    <a href="#use-cases">Use Cases</a>
+                </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <div class="social-buttons">
+                    <button class="social-btn liquid-glass"><i data-lucide="instagram"></i></button>
+                    <button class="social-btn liquid-glass"><i data-lucide="linkedin"></i></button>
+                    <button class="social-btn liquid-glass"><i data-lucide="twitter"></i></button>
+                </div>
+                <button class="mobile-menu-btn liquid-glass" id="mobile-menu-toggle">
+                    <i data-lucide="menu" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#philosophy">Philosophy</a>
+            <a href="#use-cases">Use Cases</a>
+            <div class="mobile-socials">
+                <button class="social-btn liquid-glass"><i data-lucide="instagram"></i></button>
+                <button class="social-btn liquid-glass"><i data-lucide="linkedin"></i></button>
+                <button class="social-btn liquid-glass"><i data-lucide="twitter"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <video autoplay loop muted playsinline class="hero-video">
+                    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_120549_0cd82c36-56b3-4dd9-b190-069cfc3a623f.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay"></div>
+                <div class="hero-gradient"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="avatar-row fade-up">
+                    <div class="avatars">
+                        <img src="https://picsum.photos/seed/avatar1/100/100" alt="User 1">
+                        <img src="https://picsum.photos/seed/avatar2/100/100" alt="User 2">
+                        <img src="https://picsum.photos/seed/avatar3/100/100" alt="User 3">
+                    </div>
+                    <span class="avatar-text">7,000+ people already subscribed</span>
+                </div>
+
+                <h1 class="hero-title fade-up">Get <span class="font-serif italic">Inspired</span> with Us</h1>
+                
+                <p class="hero-subtitle fade-up">
+                    Join our feed for meaningful updates, news around technology and a shared journey toward depth and direction.
+                </p>
+
+                <div class="email-form-container fade-up">
+                    <form id="subscribe-form">
+                        <div class="email-form-wrapper liquid-glass" id="form-wrapper">
+                            <input type="email" id="email-input" class="email-input" placeholder="Enter your email" required>
+                            <button type="submit" class="subscribe-btn" id="submit-btn">SUBSCRIBE</button>
+                        </div>
+                    </form>
+                    <p class="error-message" id="error-message"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section" id="how-it-works">
+            <h2 class="section-title fade-up">Search has <span class="font-serif italic">changed.</span> Have you?</h2>
+            <p class="search-subtitle fade-up">
+                The way we find answers is no longer a list of links. It's a dialogue. Mindloop helps you navigate this new landscape with depth and intent.
+            </p>
+
+            <div class="platforms-grid">
+                <div class="platform-card fade-up">
+                    <div class="platform-img-wrapper">
+                        <img src="https://picsum.photos/seed/chatgpt/400/400" alt="ChatGPT" class="platform-img">
+                        <div class="platform-overlay"></div>
+                    </div>
+                    <h3 class="platform-name">ChatGPT</h3>
+                    <p class="platform-desc">The pioneer of conversational AI, redefining how we interact with information.</p>
+                </div>
+                <div class="platform-card fade-up">
+                    <div class="platform-img-wrapper">
+                        <img src="https://picsum.photos/seed/perplexity/400/400" alt="Perplexity" class="platform-img">
+                        <div class="platform-overlay"></div>
+                    </div>
+                    <h3 class="platform-name">Perplexity</h3>
+                    <p class="platform-desc">Real-time search meets AI-driven synthesis for instant clarity.</p>
+                </div>
+                <div class="platform-card fade-up">
+                    <div class="platform-img-wrapper">
+                        <img src="https://picsum.photos/seed/googleai/400/400" alt="Google AI" class="platform-img">
+                        <div class="platform-overlay"></div>
+                    </div>
+                    <h3 class="platform-name">Google AI</h3>
+                    <p class="platform-desc">The search giant's evolution into a generative knowledge engine.</p>
+                </div>
+            </div>
+
+            <p class="search-footer fade-up">If you don't answer the questions, someone else will.</p>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="mission-section" id="philosophy">
+            <div class="mission-video-wrapper fade-up">
+                <div class="mission-video-glow"></div>
+                <video autoplay loop muted playsinline class="mission-video">
+                    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_132944_a0d124bb-eaa1-4082-aa30-2310efb42b4b.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="scroll-reveal-text" id="mission-text-container">
+                <p class="reveal-p1" id="reveal-p1"></p>
+                <p class="reveal-p2" id="reveal-p2"></p>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section class="solution-section" id="use-cases">
+            <span class="solution-label fade-up">SOLUTION</span>
+            <h2 class="section-title fade-up">The platform for <span class="font-serif italic">meaningful</span> content</h2>
+
+            <div class="solution-video-wrapper fade-up">
+                <div class="solution-video-glow"></div>
+                <video autoplay loop muted playsinline class="solution-video">
+                    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_125119_8e5ae31c-0021-4396-bc08-f7aebeb877a2.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card fade-up">
+                    <div class="feature-line"></div>
+                    <h3 class="feature-title">Curated Feed</h3>
+                    <p class="feature-desc">A distraction-free environment focused on high-quality content that matters to you.</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <div class="feature-line"></div>
+                    <h3 class="feature-title">Writer Tools</h3>
+                    <p class="feature-desc">Powerful yet simple tools designed to help you craft your best work and reach your audience.</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <div class="feature-line"></div>
+                    <h3 class="feature-title">Community</h3>
+                    <p class="feature-desc">Connect with like-minded readers and writers in a space built for meaningful dialogue.</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <div class="feature-line"></div>
+                    <h3 class="feature-title">Distribution</h3>
+                    <p class="feature-desc">Smart distribution that ensures your voice is heard by the people who value it most.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <video id="cta-video" autoplay loop muted playsinline class="cta-bg-video"></video>
+            <div class="cta-overlay"></div>
+
+            <div class="cta-content">
+                <div class="cta-icon-wrapper fade-up">
+                    <div class="cta-icon-inner"></div>
+                </div>
+
+                <h2 class="section-title fade-up">Start Your <span class="font-serif italic">Journey</span></h2>
+                
+                <p class="search-subtitle fade-up" style="margin-bottom: 4rem;">
+                    Join a community of forward-thinking readers and writers. Experience content with depth, direction, and purpose.
+                </p>
+
+                <div class="cta-buttons fade-up">
+                    <button class="btn-primary">Subscribe Now</button>
+                    <button class="btn-secondary liquid-glass">Start Writing</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <p class="footer-author">Developed and Programmed by: Amr Khaled</p>
+            <div class="footer-socials">
+                <button class="social-btn liquid-glass"><i data-lucide="instagram"></i></button>
+                <button class="social-btn liquid-glass"><i data-lucide="linkedin"></i></button>
+                <button class="social-btn liquid-glass"><i data-lucide="twitter"></i></button>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">© 2026 Mindloop. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
